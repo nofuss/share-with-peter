@@ -24,6 +24,15 @@ application:
             annotations:
               require-adobe-auth: false
               final: true
+          toys:
+            function: actions/generic/toys.js
+            web: 'yes'
+            runtime: nodejs:22
+            inputs:
+              LOG_LEVEL: debug
+            annotations:
+              require-adobe-auth: false
+              final: true
           publish-events:
             function: actions/publish-events/index.js
             web: 'yes'
@@ -34,3 +43,6 @@ application:
             annotations:
               require-adobe-auth: true
               final: true
+    database:
+      auto-provision: false
+      region: amer
