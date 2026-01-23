@@ -7,6 +7,7 @@ async function main(params) {
     let client
     try {
         const db = await libDb.init()
+        // const db = await libDb.init({region: "emea"})
         client = await db.connect()
         const collection = client.collection('toys')
         const list = await collection

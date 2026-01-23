@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "dependencies": {
+    "@adobe/aio-cli-plugin-app": "^14.3.2-pre.2026-01-09.sha-7b51973e",
     "@adobe/aio-lib-db": "^0.1.0-beta.4",
     "@adobe/aio-sdk": "^6",
     "@adobe/exc-app": "^1.3.0",
